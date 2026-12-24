@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Europa 2027</title>
+<meta name="claude:search" content="Guía de viaje por Europa, enero y febrero de 2027: siete paradas unidas como una línea de metro. Se entra a cada país y a cada día para ver horarios, fichas de cada lugar, mapas con el recorrido y tiempos de traslado. Incluye guías de museos.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#15171c" media="(prefers-color-scheme:dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<meta name="apple-mobile-web-app-title" content="Europa 2027">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="vista" tabindex="-1"><p class="cargando">Cargando el viaje…</p></main>
+<nav id="menu" aria-label="Secciones">
+  <a href="#inicio" data-s="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18M6 6h0M6 12h0M6 18h0M11 6h8M11 12h8M11 18h8"/></svg>Viaje</a>
+  <a href="#hoy" data-s="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hoy</a>
+  <a href="#museos" data-s="museos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-6 9 6M5 9v9M10 9v9M14 9v9M19 9v9M3 21h18"/></svg>Museos</a>
+  <a href="#datos" data-s="datos"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v0"/></svg>Datos</a>
+</nav>
+<dialog id="visor" aria-label="Imagen ampliada"><div class="barra"><b id="visorT"></b><button id="visorX">Cerrar</button></div><div class="lienzo"><img id="visorI" alt=""></div></dialog>
+<script src="lib/leaflet.js"></script>
+<script src="lugares.js"></script>
+<script src="viaje.js"></script>
+<script src="rutas.js"></script>
+<script src="mapas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
