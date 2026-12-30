@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nueva York 2027</title>
+<meta name="claude:search" content="Guía de viaje por Nueva York del 2 al 9 de enero de 2027. Cada día tiene horarios, la forma de llegar a cada lugar en subte o a pie, fichas con descripción y un mapa con el recorrido. Incluye cómo orientarse, cómo usar el subte y datos útiles.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<meta name="apple-mobile-web-app-title" content="Nueva York">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="vista" tabindex="-1"><p class="cargando">Cargando el viaje…</p></main>
+<nav id="menu" aria-label="Secciones">
+  <a href="#inicio" data-s="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18M6 6h0M6 12h0M6 18h0M11 6h8M11 12h8M11 18h8"/></svg>Viaje</a>
+  <a href="#hoy" data-s="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hoy</a>
+  <a href="#moverse" data-s="moverse"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4M9 14h0M15 14h0"/></svg>Moverse</a>
+  <a href="#datos" data-s="datos"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v0"/></svg>Datos</a>
+</nav>
+<script src="lib/leaflet.js"></script>
+<script src="lugares.js"></script>
+<script src="viaje.js"></script>
+<script src="rutas.js"></script>
+<script src="mapas.js"></script>
+<script src="ayuda.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
